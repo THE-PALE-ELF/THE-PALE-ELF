@@ -1,5 +1,6 @@
 ## ⋆ RICK / RICKLE
 ㅤㅤ. . *kystarion my beloveds*
+
 . **20** + feel free to int, cuddle, hide. 
 . always at safe docks or 18+ genshin - at island otherwise! 
 
